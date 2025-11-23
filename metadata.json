@@ -1,0 +1,7 @@
+{
+  "name": "LinguaFlow AI",
+  "description": "An AI-powered English speaking improvement coach that helps you practice pronunciation, fluency, and intonation with real-time feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
